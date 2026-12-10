@@ -1,0 +1,5 @@
+pair,mean_offset_Cd,rmse_Cd
+D vs E,-0.0102,0.0105
+E vs D,0.0112,0.0118
+F vs G,0.0034,0.0042
+G vs F,-0.0031,0.0038

@@ -1,0 +1,17 @@
+scheme,model,RMSE Cd,RMSE Q (L/s),MAPE Q (%),Bias Q (%),PI coverage (%),PI width (% of Q)
+random 5-fold x2,Kindsvater-Carter,0.0344,1.0046,4.399,-3.591,,
+random 5-fold x2,Linear refit,0.0126,0.3153,1.5041,0.0404,94.7727,7.3347
+random 5-fold x2,Gaussian process,0.0049,0.1583,0.5265,-0.0035,93.1818,2.6781
+random 5-fold x2,Boosting + CV+,0.006,0.18,0.6725,0.0434,96.25,3.883
+leave-config-out,Kindsvater-Carter,0.0344,1.0046,4.399,-3.591,,
+leave-config-out,Linear refit,0.0137,0.34,1.6393,0.0571,89.5455,7.2877
+leave-config-out,Gaussian process,0.0199,0.7092,2.4516,0.2634,67.7273,9.8777
+leave-config-out,Boosting + CV+,0.0155,0.6144,1.8065,0.1907,65.0,3.8103
+EFML -> HHLab,Kindsvater-Carter,0.0301,1.6248,3.9429,-2.9466,,
+EFML -> HHLab,Linear refit,0.0111,0.4426,1.313,0.4763,97.1963,7.6898
+EFML -> HHLab,Gaussian process,0.0229,1.4308,2.6194,-2.4321,39.2523,4.2265
+EFML -> HHLab,Boosting + CV+,0.0187,1.0267,2.1157,-0.6886,52.3364,3.1094
+HHLab -> EFML,Kindsvater-Carter,0.0357,0.6966,4.5456,-3.798,,
+HHLab -> EFML,Linear refit,0.0144,0.2954,1.7352,-0.6077,81.982,5.6118
+HHLab -> EFML,Gaussian process,0.0162,0.2917,1.8886,0.0498,85.2853,6.1548
+HHLab -> EFML,Boosting + CV+,0.0182,0.391,2.2272,-0.2311,68.7688,5.6595

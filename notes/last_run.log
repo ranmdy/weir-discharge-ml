@@ -1,0 +1,71 @@
+440 runs, 13 configurations, features ['H_over_P', 'theta_deg', 'log_Re']
+  random 5-fold x2: split 1/10
+  random 5-fold x2: split 2/10
+  random 5-fold x2: split 3/10
+  random 5-fold x2: split 4/10
+  random 5-fold x2: split 5/10
+  random 5-fold x2: split 6/10
+  random 5-fold x2: split 7/10
+  random 5-fold x2: split 8/10
+  random 5-fold x2: split 9/10
+  random 5-fold x2: split 10/10
+  leave-config-out: split 1/13
+  leave-config-out: split 2/13
+  leave-config-out: split 3/13
+  leave-config-out: split 4/13
+  leave-config-out: split 5/13
+  leave-config-out: split 6/13
+  leave-config-out: split 7/13
+  leave-config-out: split 8/13
+  leave-config-out: split 9/13
+  leave-config-out: split 10/13
+  leave-config-out: split 11/13
+  leave-config-out: split 12/13
+  leave-config-out: split 13/13
+.venv/lib/python3.12/site-packages/sklearn/gaussian_process/kernels.py:451: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__length_scale is close to the specified upper bound 1000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+  EFML -> HHLab: split 1/1
+  HHLab -> EFML: split 1/1
+                                    RMSE Cd  ...  PI width (% of Q)
+scheme           model                       ...                   
+random 5-fold x2 Kindsvater-Carter    0.034  ...                NaN
+                 Linear refit         0.013  ...              7.335
+                 Gaussian process     0.005  ...              2.678
+                 Boosting + CV+       0.006  ...              3.883
+leave-config-out Kindsvater-Carter    0.034  ...                NaN
+                 Linear refit         0.014  ...              7.288
+                 Gaussian process     0.020  ...              9.878
+                 Boosting + CV+       0.016  ...              3.810
+EFML -> HHLab    Kindsvater-Carter    0.030  ...                NaN
+                 Linear refit         0.011  ...              7.690
+                 Gaussian process     0.023  ...              4.226
+                 Boosting + CV+       0.019  ...              3.109
+HHLab -> EFML    Kindsvater-Carter    0.036  ...                NaN
+                 Linear refit         0.014  ...              5.612
+                 Gaussian process     0.016  ...              6.155
+                 Boosting + CV+       0.018  ...              5.660
+
+[16 rows x 6 columns]
+
+Kindsvater-Carter on the vertical plates only
+            n  bias Q (%)  MAPE Q (%)
+facility                            
+EFML      27        3.16        3.16
+HHLab     22        2.20        2.20
+
+Cd scatter expected from instrument accuracy alone
+           median_Cd_sd  median_rel_pct  max_rel_pct
+facility                                           
+EFML            0.0142          2.1081      13.1096
+HHLab           0.0101          1.4736       3.2091
+
+repeat set-ups
+      pair  mean_offset_Cd  rmse_Cd
+0  D vs E         -0.0102   0.0105
+1  E vs D          0.0112   0.0118
+2  F vs G          0.0034   0.0042
+3  G vs F         -0.0031   0.0038
+
+linear refit on all data: Cd = 0.5617 + 0.1133 H/P + 0.0675 cos(theta), s = 0.0125
+
+GP kernel fitted on all data: 1.27**2 * RBF(length_scale=[2.48, 0.25, 1.77]) + WhiteKernel(noise_level=0.0173)

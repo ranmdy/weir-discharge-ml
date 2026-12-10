@@ -1,3 +1,4 @@
+# Quick hand check of the thesis numbers before writing src/thesis_case.py. Plain python, no packages.
 import math
 y0=[.096,.097,.097,.099,.101,.102,.102,.103,.104,.104]
 Q=[1.31e-4,1.29e-4,1.38e-4,1.40e-4,1.54e-4,1.63e-4,1.73e-4,1.76e-4,1.87e-4,2.0e-4]

@@ -7,3 +7,5 @@ What there is: 10 free-flow runs over one semicircular broad-crested model spann
 What there isn't: crest height P, crest radius R, crest length, head over the crest, bed slope, instrument type and reading accuracy, water temperature.
 
 What that means: Cd can't be computed from measured quantities without assuming P. First look (`notebooks/first_look.py`) says the best-fit P is about 70 mm but gives Cd about 0.06, and the P needed for Cd near 1 (about 92 mm) leaves heads of 4-12 mm, where a 1 mm depth reading error is 10-25% of the head. Any P I use has to be labelled as assumed and run as a sensitivity range, never a single value.
+
+Tilting weir data (the ML part) is described in `data/README.md`. The one thing worth repeating here: P and the plate angle move together in that data (one plate per flume, P = plate length x sin theta), so "effect of H/P" and "effect of angle" are partly the same thing as far as any model fitted to it can tell.
