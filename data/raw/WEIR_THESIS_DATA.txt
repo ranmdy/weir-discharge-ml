@@ -1,0 +1,128 @@
+WEIR THESIS DATA (for Project 1)
+Source: Adaramodu, R. O. (2024). "Experimental Investigation of Flow Characteristics over Semicircular Broad-Crested
+Weir Models." B.Eng. thesis, Department of Civil Engineering, Ekiti State University. Supervisor: Dr. Toyin Omotoso.
+File: data/Adaramodu_Thesis_FINAL.docx (Tables 4.1, 4.2, 4.3, 4.4; Sections 3.1-3.8, 4.6-4.7, Chapter 5).
+Everything below is copied from the thesis unless it is marked [NOT IN THESIS] or [DERIVED].
+
+
+1. WEIR AND CHANNEL
+
+Weir type:          Semicircular broad-crested weir model, one model only.
+Placement:          Fixed across the full width of the flume, normal to the flow, sealed at the bed and side walls.
+                    Flow over the full width, so crest width b = channel width B.
+Channel width B:    0.300 m (the thesis uses b = 0.300 m in every calculation).
+Crest width b:      0.300 m (full width).
+Crest height P:     [NOT IN THESIS] Not recorded.
+Crest radius R:     [NOT IN THESIS] Not recorded.
+Crest length L:     [NOT IN THESIS] Not recorded.
+Flume:              Armfield-type laboratory flume, Department of Civil Engineering, Landmark University, Omu-Aran,
+                    Kwara State. Straight rectangular section 5 m long and 300 mm wide; bed slope adjustable up to
+                    1 in 50 (slope used: [NOT IN THESIS]); recirculating through a 150 mm pipe at up to 30 L/s.
+Flow condition:     Free flow (not submerged) in all runs.
+Water temperature:  [NOT IN THESIS] Not recorded. Assume 20 degrees C and say so.
+
+
+2. RUN DATA (Table 4.1 and Table 4.3 of the thesis)
+
+y0 = upstream flow depth, measured from the channel BED (not from the crest)
+yd = downstream flow depth
+Qa = actual discharge (volumetric)
+V  = approach velocity = Qa / (y0 x b)
+Cd = Qa / Qt, with Qt = 1.705 b H^1.5 and H taken as hu (approach velocity head negligible)
+
+Run   y0 (m)   yd (m)    Qa (x10^-4 m3/s)   V (x10^-3 m/s)   Cd
+ 1    0.096    0.0110    1.31               4.55             0.0200
+ 2    0.097    0.0110    1.29               4.43             0.0195
+ 3    0.097    0.0115    1.38               4.74             0.0209
+ 4    0.099    0.0120    1.40               4.71             0.0208
+ 5    0.101    0.0120    1.54               5.08             0.0226
+ 6    0.102    0.0130    1.63               5.33             0.0237
+ 7    0.102    0.0130    1.73               5.65             0.0248
+ 8    0.103    0.0130    1.76               5.70             0.0251
+ 9    0.104    0.0140    1.87               5.99             0.0262
+10    0.104    0.0140    2.00               6.41             0.0277
+
+Derived per run (Table 4.3):
+Run   q (x10^-4 m2/s)   V^2/2g (x10^-3 mm)   Fr0      yc (mm)   Frd
+ 1    4.37              1.05                 0.0047   2.69      0.121
+ 2    4.30              1.00                 0.0045   2.66      0.119
+ 3    4.60              1.15                 0.0049   2.78      0.119
+ 4    4.67              1.13                 0.0048   2.81      0.113
+ 5    5.13              1.32                 0.0051   2.99      0.125
+ 6    5.43              1.45                 0.0053   3.11      0.117
+ 7    5.77              1.63                 0.0057   3.24      0.124
+ 8    5.87              1.65                 0.0057   3.27      0.126
+ 9    6.23              1.83                 0.0059   3.41      0.120
+10    6.67              2.09                 0.0063   3.56      0.128
+
+The head above the crest (hu) used in the thesis's Cd calculation is NOT tabulated.
+
+[DERIVED, not measured] Back-calculating Qt = Qa / Cd and H = (Qt / (1.705 x 0.300))^(2/3) gives an implied
+head of 0.0547 m (run 1) rising to 0.0584 m (run 10), and Qt from 6.55 x 10^-3 to 7.22 x 10^-3 m3/s (the thesis
+quotes this Qt range in Section 4.6). But y0 minus this head is NOT constant (0.041 m in run 1, 0.046 m in run 10),
+so these heads are not consistent with one fixed crest height. Do not use them as measured data; use them only to
+show why the absolute Cd values cannot be trusted.
+
+
+3. HOW H (DEPTH) AND Q WERE MEASURED
+
+Depths:     Measured at single locations upstream (y0) and downstream (yd) of the weir, from the channel bed.
+            The exact distance upstream, the instrument (point gauge, scale or ruler) and its reading accuracy are
+            [NOT IN THESIS]. Fill these in from memory or the lab sheet if you can; otherwise say they were not
+            recorded.
+Discharge:  Volumetric, using the hydraulic bench (Section 3.3): at the end of each run the bench gate was closed and
+            a stopwatch started at the same moment; the stopwatch was stopped when the flow from the flume had
+            stopped completely, and the volume shown on the bench was recorded. Qa = volume / time.
+            Bench volume resolution and stopwatch accuracy: [NOT IN THESIS].
+Procedure:  Pump started, control valve set, flow allowed to become steady, then y0 and yd measured, then discharge
+            measured. Ten discharges, obtained by opening the valve further each time.
+
+Points for the uncertainty discussion (from the thesis, Sections 4.6-4.7 and 5.4):
+- Measured discharges of 0.13-0.20 L/s are small for a 0.30 m flume with a 30 L/s capacity, so the volumetric
+  method may have underestimated the flow. Timing the drain-down after the gate is closed does not measure the
+  steady flow rate directly.
+- y0 was measured from the bed, so it includes the weir height. The fitted power law Qa = 12.68 y0^4.92 (R2 = 0.929)
+  has an exponent far above the 1.5 expected for a weir, which is consistent with the wrong head datum.
+- Qt depends on the head to the power 1.5, so any error in the head datum is magnified in Cd.
+- Only one weir model, a narrow discharge range, free flow only, single measurement locations, no pressure or
+  velocity profiles over the crest.
+
+
+4. CD RELATION AND CONCLUSIONS
+
+Summary statistics (Table 4.2):
+  y0 0.096-0.104 m (mean 0.101, CV 2.9%); yd 0.0110-0.0140 m (mean 0.0124); Qa 1.29-2.00 x10^-4 m3/s (mean 1.59,
+  CV 14.7%); V 4.43-6.41 x10^-3 m/s (mean 5.26); Cd 0.0195-0.0277 (mean 0.0231, SD 0.0027, CV 11.5%).
+
+Regressions (Table 4.4, n = 10, all p < 0.001, critical F(1,8) = 5.32):
+  Qa vs y0:  Qa = 7.776 x 10^-3 y0 - 6.224 x 10^-4      r = 0.954, R2 = 0.911, F = 81.6
+  V  vs y0:  V  = 0.2062 y0 - 0.01546                    r = 0.937, R2 = 0.877, F = 57.2
+  yd vs y0:  yd = 0.3545 y0 - 0.02318                    r = 0.961, R2 = 0.924, F = 97.1
+  Cd vs y0:  Cd = 0.883 y0 - 0.06561                     r = 0.952, R2 = 0.907, F = 77.6
+  Cd vs Qa:  Cd = 113.7 Qa + 5.039 x 10^-3               r = 0.999, R2 = 0.998, F = 3860
+  Power fit: Qa = 12.68 y0^4.92                          R2 = 0.929
+  Caution from the thesis: Cd vs Qa is almost automatic, because Qt changed by only about 10% over the runs, so
+  Cd = Qa/Qt moves nearly in proportion to Qa.
+
+Conclusions:
+- Cd increased with discharge and upstream depth, which agrees with the TREND reported for semicircular and circular
+  crests (Noori and Chilmeran 2005; Abdullahi 2014; Muhammad et al. 2012; Hussain and Mohammed 2006).
+- The MAGNITUDE of Cd (mean 0.023) is one to two orders of magnitude below published values for curved crests
+  (around 1; e.g. up to 1.326 in Muhammad et al. 2012, 0.55-0.99 in Ibrahim et al. 2023). The thesis treats its Cd
+  values as relative indicators only, not design coefficients.
+- Approach flow strongly subcritical (Fr0 0.0045-0.0063), downstream flow subcritical, free-flow conditions.
+- The weir reduced mean depth from about 0.100 m upstream to 0.012 m downstream.
+- Recommendations: test more crest radii and heights over a wider discharge range, free and submerged; measure
+  discharge with a calibrated device (standard sharp-crested weir or flow meter); measure the head relative to the
+  crest with a point gauge far enough upstream; compare with published Cd for other shapes.
+
+
+5. WHAT IS MISSING AND HOW TO HANDLE IT IN THE PAPER
+
+Missing: crest height P, crest radius R, crest length, head above the crest hu for each run, bed slope, instrument
+types and accuracies, water temperature.
+If you can recover any of these (lab sheet, photos, Dr. Omotoso, Landmark University lab), add them here first.
+If not, the honest framing is a short paper on what the data can and cannot support: the relative trend of
+efficiency with flow, a quantified explanation of why the absolute Cd is off (the head datum and the drain-down
+discharge method), an uncertainty analysis with stated assumptions, and a measurement protocol for a repeat study.
+Do not invent P or hu; any value used must be labelled as assumed and tested over a range (sensitivity analysis).
